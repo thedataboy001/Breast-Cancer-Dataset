@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/DELL/Desktop/Data%20File/ML%20Project/Breast%20Cancer%20Dataset/mlruns/397923104653190225/models/m-11411f41fb934fec95c0ec914aebf22f/artifacts
+creation_timestamp: 1763940939739
+experiment_id: '397923104653190225'
+last_updated_timestamp: 1763940946788
+model_id: m-11411f41fb934fec95c0ec914aebf22f
+model_type: null
+name: model
+source_run_id: 5ab6935b179a4f9c911298b2aa85ef12
+status: 2
+status_message: null

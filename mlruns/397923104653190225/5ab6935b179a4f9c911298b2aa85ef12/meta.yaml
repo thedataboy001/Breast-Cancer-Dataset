@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/DELL/Desktop/Data%20File/ML%20Project/Breast%20Cancer%20Dataset/mlruns/397923104653190225/5ab6935b179a4f9c911298b2aa85ef12/artifacts
+end_time: 1763940948105
+entry_point_name: ''
+experiment_id: '397923104653190225'
+lifecycle_stage: active
+run_id: 5ab6935b179a4f9c911298b2aa85ef12
+run_name: caring-kite-299
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763940939278
+status: 3
+tags: []
+user_id: DELL

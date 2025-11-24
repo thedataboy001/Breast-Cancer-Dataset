@@ -1,0 +1,51 @@
+artifact_path: file:///c:/Users/DELL/Desktop/Data%20File/ML%20Project/Breast%20Cancer%20Dataset/mlruns/397923104653190225/models/m-ff25541128ed4328960eb69a58b8114a/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.19
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+is_signature_from_type_hint: false
+mlflow_version: 3.5.1
+model_id: m-ff25541128ed4328960eb69a58b8114a
+model_size_bytes: 33064
+model_uuid: m-ff25541128ed4328960eb69a58b8114a
+prompts: null
+run_id: 258425b83104415e91f2177b06d34364
+signature:
+  inputs: '[{"type": "double", "name": "radius_mean", "required": true}, {"type":
+    "double", "name": "texture_mean", "required": true}, {"type": "double", "name":
+    "perimeter_mean", "required": true}, {"type": "double", "name": "area_mean", "required":
+    true}, {"type": "double", "name": "smoothness_mean", "required": true}, {"type":
+    "double", "name": "compactness_mean", "required": true}, {"type": "double", "name":
+    "concavity_mean", "required": true}, {"type": "double", "name": "concave points_mean",
+    "required": true}, {"type": "double", "name": "symmetry_mean", "required": true},
+    {"type": "double", "name": "fractal_dimension_mean", "required": true}, {"type":
+    "double", "name": "radius_se", "required": true}, {"type": "double", "name": "texture_se",
+    "required": true}, {"type": "double", "name": "perimeter_se", "required": true},
+    {"type": "double", "name": "area_se", "required": true}, {"type": "double", "name":
+    "smoothness_se", "required": true}, {"type": "double", "name": "compactness_se",
+    "required": true}, {"type": "double", "name": "concavity_se", "required": true},
+    {"type": "double", "name": "concave points_se", "required": true}, {"type": "double",
+    "name": "symmetry_se", "required": true}, {"type": "double", "name": "fractal_dimension_se",
+    "required": true}, {"type": "double", "name": "radius_worst", "required": true},
+    {"type": "double", "name": "texture_worst", "required": true}, {"type": "double",
+    "name": "perimeter_worst", "required": true}, {"type": "double", "name": "area_worst",
+    "required": true}, {"type": "double", "name": "smoothness_worst", "required":
+    true}, {"type": "double", "name": "compactness_worst", "required": true}, {"type":
+    "double", "name": "concavity_worst", "required": true}, {"type": "double", "name":
+    "concave points_worst", "required": true}, {"type": "double", "name": "symmetry_worst",
+    "required": true}, {"type": "double", "name": "fractal_dimension_worst", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-11-23 23:35:48.453013'

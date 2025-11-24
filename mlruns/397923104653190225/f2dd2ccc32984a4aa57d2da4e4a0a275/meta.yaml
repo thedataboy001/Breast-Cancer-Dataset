@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/DELL/Desktop/Data%20File/ML%20Project/Breast%20Cancer%20Dataset/mlruns/397923104653190225/f2dd2ccc32984a4aa57d2da4e4a0a275/artifacts
+end_time: 1763940939262
+entry_point_name: ''
+experiment_id: '397923104653190225'
+lifecycle_stage: active
+run_id: f2dd2ccc32984a4aa57d2da4e4a0a275
+run_name: bemused-toad-417
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763940923448
+status: 3
+tags: []
+user_id: DELL
